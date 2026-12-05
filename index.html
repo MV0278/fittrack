@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>FitTrack AI — Your Fitness, Made Personal</title>
+
+  <meta
+    name="description"
+    content="FitTrack AI tracks your steps, calories and workouts while providing personalized fitness recommendations."
+  >
+
+  <meta
+    name="theme-color"
+    content="#1f8f49"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       NAVIGATION
+       ===================================================== -->
+
+  <header class="nav" id="nav">
+
+    <div class="container nav-inner">
+
+      <a href="#top" class="logo">
+        🌿 FitTrack<span>AI</span>
+      </a>
+
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+
+      <nav class="links" id="links">
+
+        <a href="#features">
+          Features
+        </a>
+
+        <a href="#how">
+          How it works
+        </a>
+
+        <a href="#download" class="btn btn-sm">
+          Download
+        </a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <!-- =====================================================
+       MAIN
+       ===================================================== -->
+
+  <main id="top">
+
+
+    <!-- ===================================================
+         HERO
+         =================================================== -->
+
+    <section class="hero container">
+
+      <div class="hero-text reveal">
+
+        <span class="badge">
+          AI • FITNESS • HEALTH
+        </span>
+
+        <h1>
+          Your fitness journey,
+          <em>made personal.</em>
+        </h1>
+
+        <p class="tagline">
+          Track your activity, understand your progress,
+          and get recommendations tailored to your body,
+          your goals, and your everyday routine.
+        </p>
+
+        <div class="cta">
+
+          <a
+            class="btn"
+            href="app-release.apk"
+            download
+          >
+            ⬇ Download Android App
+          </a>
+
+          <a
+            class="btn btn-ghost"
+            href="#features"
+          >
+            Explore Features
+          </a>
+
+        </div>
+
+        <p class="note">
+          Android only • APK installation
+        </p>
+
+      </div>
+
+
+      <!-- PHONE PREVIEW -->
+
+      <div
+        class="phone reveal"
+        aria-label="Preview of FitTrack AI application"
+      >
+
+        <div class="screen">
+
+          <p class="small">
+            TODAY
+          </p>
+
+          <div class="ring">
+
+            <svg
+              viewBox="0 0 120 120"
+              aria-hidden="true"
+            >
+
+              <circle
+                class="track"
+                cx="60"
+                cy="60"
+                r="52"
+              />
+
+              <circle
+                class="bar"
+                id="ringBar"
+                cx="60"
+                cy="60"
+                r="52"
+              />
+
+            </svg>
+
+            <div class="ring-text">
+
+              <strong id="stepCount">
+                0
+              </strong>
+
+              <span>
+                / 10,000 steps
+              </span>
+
+            </div>
+
+          </div>
+
+
+          <!-- MINI STATS -->
+
+          <div class="mini-cards">
+
+            <div>
+              <b>🔥 320</b>
+              <span>kcal</span>
+            </div>
+
+            <div>
+              <b>🏋️ 45</b>
+              <span>min workout</span>
+            </div>
+
+          </div>
+
+
+          <!-- AI MESSAGE -->
+
+          <div class="tip">
+            🤖 Great pace! Keep moving and stay
+            consistent with your daily goal.
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         TRUST / INTRO BAR
+         =================================================== -->
+
+    <section class="trust">
+
+      <div class="container">
+
+        <div class="trust-inner">
+
+          <strong>
+            Built for everyday fitness
+          </strong>
+
+          <span>•</span>
+
+          <span>
+            Activity tracking
+          </span>
+
+          <span>•</span>
+
+          <span>
+            Personalized insights
+          </span>
+
+          <span>•</span>
+
+          <span>
+            AI-powered recommendations
+          </span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         FEATURES
+         =================================================== -->
+
+    <section
+      class="section"
+      id="features"
+    >
+
+      <div class="container">
+
+        <h2 class="reveal">
+          Everything you need to stay on track
+        </h2>
+
+        <p class="sub reveal">
+          Simple tools designed around your activity,
+          your profile and your progress.
+        </p>
+
+
+        <div class="grid">
+
+
+          <!-- FEATURE 1 -->
+
+          <article class="card reveal">
+
+            <span class="icon">
+              👣
+            </span>
+
+            <h3>
+              Smart Step Tracking
+            </h3>
+
+            <p>
+              Uses your Android device's physical
+              step sensor to automatically track
+              your daily movement.
+            </p>
+
+          </article>
+
+
+          <!-- FEATURE 2 -->
+
+          <article class="card reveal">
+
+            <span class="icon">
+              🔥
+            </span>
+
+            <h3>
+              Personalized Calories
+            </h3>
+
+            <p>
+              Estimate activity calories using your
+              personal profile and recorded activity.
+            </p>
+
+          </article>
+
+
+          <!-- FEATURE 3 -->
+
+          <article class="card reveal">
+
+            <span class="icon">
+              🏋️
+            </span>
+
+            <h3>
+              Workout Tracking
+            </h3>
+
+            <p>
+              Record workout duration and estimate
+              the energy used during exercise.
+            </p>
+
+          </article>
+
+
+          <!-- FEATURE 4 -->
+
+          <article class="card reveal">
+
+            <span class="icon">
+              📊
+            </span>
+
+            <h3>
+              Progress Tracking
+            </h3>
+
+            <p>
+              Follow your daily activity and see how
+              consistently you are working toward
+              your fitness goals.
+            </p>
+
+          </article>
+
+
+          <!-- FEATURE 5 -->
+
+          <article class="card reveal">
+
+            <span class="icon">
+              🤖
+            </span>
+
+            <h3>
+              AI Recommendations
+            </h3>
+
+            <p>
+              Receive personalized recommendations
+              based on your activity and progress.
+            </p>
+
+          </article>
+
+
+          <!-- FEATURE 6 -->
+
+          <article class="card reveal">
+
+            <span class="icon">
+              👤
+            </span>
+
+            <h3>
+              Personal Profile
+            </h3>
+
+            <p>
+              Uses age, height, weight and sex to
+              personalize fitness and calorie estimates.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         HOW IT WORKS
+         =================================================== -->
+
+    <section
+      class="section alt"
+      id="how"
+    >
+
+      <div class="container">
+
+        <h2 class="reveal">
+          Start your fitness journey in 3 steps
+        </h2>
+
+
+        <div class="sub reveal">
+          Set up once. Track automatically.
+          Keep improving every day.
+        </div>
+
+
+        <ol class="steps">
+
+
+          <!-- STEP 1 -->
+
+          <li class="reveal">
+
+            <b>
+              1
+            </b>
+
+            <h3>
+              Install
+            </h3>
+
+            <p>
+              Download FitTrack AI and install the
+              Android application on your phone.
+            </p>
+
+          </li>
+
+
+          <!-- STEP 2 -->
+
+          <li class="reveal">
+
+            <b>
+              2
+            </b>
+
+            <h3>
+              Create your profile
+            </h3>
+
+            <p>
+              Enter your age, height, weight and sex
+              to personalize your fitness calculations.
+            </p>
+
+          </li>
+
+
+          <!-- STEP 3 -->
+
+          <li class="reveal">
+
+            <b>
+              3
+            </b>
+
+            <h3>
+              Move & improve
+            </h3>
+
+            <p>
+              Walk, work out, monitor your progress
+              and use personalized recommendations
+              to stay consistent.
+            </p>
+
+          </li>
+
+        </ol>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         DOWNLOAD
+         =================================================== -->
+
+    <section
+      class="section"
+      id="download"
+    >
+
+      <div class="container">
+
+        <div class="cta-box reveal">
+
+          <h2>
+            Ready to take the first step?
+          </h2>
+
+          <p>
+            Download FitTrack AI for Android and
+            start tracking your fitness journey.
+          </p>
+
+          <a
+            class="btn btn-light"
+            href="app-release.apk"
+            download
+          >
+            ⬇ Download Android App
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+
+  <footer>
+
+    <p>
+      FitTrack AI • Student Project • Developed by
+      <strong>Mahanth V</strong>
+      • © <span id="year"></span>
+    </p>
+
+    <p class="disclaimer">
+      Calorie and activity values are estimates and
+      are not medical advice.
+    </p>
+
+  </footer>
+
+
+  <!-- =====================================================
+       JAVASCRIPT
+       ===================================================== -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
